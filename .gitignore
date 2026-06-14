@@ -1,2 +1,4 @@
 data
 dataset
+frontend/node_modules
+public/models
