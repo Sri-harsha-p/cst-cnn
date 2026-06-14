@@ -1,5 +1,5 @@
 data
 dataset
 frontend/node_modules
-public/models
+frontend/public/models
 venv
